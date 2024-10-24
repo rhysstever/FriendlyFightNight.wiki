@@ -9,3 +9,7 @@
 | Friend Pack 1 | Mark | Shadow Shot. Fire a quick secondary shot after firing | Grappling Spear. Throw a spear that drags your opponent towards |
 | Friend Pack 1 | Angela | Growth Mindset. Slowly heal over time | Entangle. Root your opponent OR Lunge. Dash in a given direction |
 | Friend Pack 1 | River | Runner. Faster move speed | Brick Layer. Lay down blocks that damage enemies that walk on them |
+| Friend Pack 2 | Aidan | Passive | Active |
+| Friend Pack 2 | Corey | Passive | Active |
+| Friend Pack 2 | Daria | Passive | Active |
+| Friend Pack 2 | Meghan | Passive | Active |
