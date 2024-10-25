@@ -8,7 +8,7 @@
 
 | Name  | Passive | Active | 
 | ----- | ------- | ------ | 
-| Con   |         | ⚠️    |
+| Con   | ⚠️      | ✔️    |
 | Grace | ✔️      | ✔️    | 
 | Rhys  | ✔️      | ✔️    | 
 | Sam   | ✔️      |       | 
