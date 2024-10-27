@@ -24,6 +24,7 @@
 
 ## UI
 
+- [x] Add a custom font for UI text
 - [ ] Main Menu
 - [ ] Character Select Menu
 - [ ] Game UI
@@ -35,8 +36,10 @@
 - [ ] Pause Menu
 - [ ] Game Over Menu
 
-## Misc
-- [x] Add a custom font for UI text
-- [ ] Use Kenny assets
-  - [ ] UI components
+## Map
+- [x] Gray box
+- [x] Add collisions
+- [x] Use Kenny assets to create a map
   - [ ] Credit Kenny
+- [ ] Use other asset/tile packs to make other maps
+- [ ] Create a map select menu 
