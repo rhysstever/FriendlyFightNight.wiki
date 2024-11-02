@@ -27,6 +27,7 @@
 - [x] Add a custom font for UI text
 - [ ] Main Menu
 - [ ] Character Select Menu
+- [ ] Map Select Menu
 - [ ] Game UI
   - [x] Player health bars
   - [x] Player special bars
