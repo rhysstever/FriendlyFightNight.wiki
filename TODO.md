@@ -11,7 +11,7 @@
 | Con   | ✔️      | ✔️    |
 | Grace | ✔️      | ✔️    | 
 | Rhys  | ✔️      | ✔️    | 
-| Sam   | ✔️      |       | 
+| Sam   | ✔️      | ⚠️    | 
 
 ### Animations
 
