@@ -9,8 +9,8 @@
 | Name  | Passive | Active | 
 | ----- | ------- | ------ | 
 | Con   | ✔️      | ✔️    |
-| Grace | ✔️      | ✔️    | 
-| Rhys  | ✔️      | ✔️    | 
+| Grace | ⚠️      | ✔️    | 
+| Rhys  | ✔️      | ⚠️    | 
 | Sam   | ✔️      | ⚠️    | 
 
 ### Animations
