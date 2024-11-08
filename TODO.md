@@ -15,12 +15,12 @@
 
 ### Animations
 
-| Name  | Idle | Running | Jumping | Firing | Special |
-| ----- | ---- | ------- |-------- | ------ | ------- |
-| Con   | ✔️   | ✔️     | ✔️      |        |         |
-| Grace | ✔️   | ✔️     | ✔️      |        |         |
-| Rhys  | ✔️   | ✔️     | ✔️      |        |         |
-| Sam   | ✔️   | ✔️     | ✔️      |        |         |
+| Name  | Idle | Running | Jumping | Special |
+| ----- | ---- | ------- |-------- | ------- |
+| Con   | ✔️   | ✔️     | ✔️      |         |
+| Grace | ✔️   | ✔️     | ✔️      |         |
+| Rhys  | ✔️   | ✔️     | ✔️      |         |
+| Sam   | ✔️   | ✔️     | ✔️      |         |
 
 ## UI
 
