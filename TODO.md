@@ -27,13 +27,16 @@
 - [x] Add a custom font for UI text
 - [ ] Main Menu
 - [ ] Character Select Menu
+  - [ ] Character Images to choose character
+  - [ ] Character Ability Descriptions
 - [ ] Map Select Menu
+  - [ ] Map Images to choose maps
 - [ ] Game UI
   - [x] Player health bars
   - [x] Player special bars
   - [x] Player character names
   - [ ] Player special text when used
-  - [ ] Active effects (buffs and debuffs)
+  - [ ] Active effects icons (buffs and debuffs)
 - [ ] Pause Menu
 - [ ] Game Over Menu
 
