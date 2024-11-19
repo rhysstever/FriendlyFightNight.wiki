@@ -25,20 +25,20 @@
 ## UI
 
 - [x] Add a custom font for UI text
-- [ ] Main Menu
-- [ ] Character Select Menu
-  - [ ] Character Images to choose character
+- [x] Main Menu
+- [x] Character Select Menu
+  - [x] Character Images to choose character
   - [ ] Character Ability Descriptions
-- [ ] Map Select Menu
+- [x] Map Select Menu
   - [ ] Map Images to choose maps
-- [ ] Game UI
+- [x] Game UI
   - [x] Player health bars
   - [x] Player special bars
   - [x] Player character names
   - [ ] Player special text when used
   - [ ] Active effects icons (buffs and debuffs)
-- [ ] Pause Menu
-- [ ] Game Over Menu
+- [x] Pause Menu
+- [x] Results Menu
 
 ## Map
 - [x] Gray box
@@ -46,4 +46,3 @@
 - [x] Use Kenny assets to create a map
   - [ ] Credit Kenny
 - [ ] Use other asset/tile packs to make other maps
-- [ ] Create a map select menu 
