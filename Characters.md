@@ -6,7 +6,7 @@
 | OG Pack | Grace | Attractive. Far away enemies are slowed | Coffee Sip. Regain some health |
 | OG Pack | Sam | Befriend. Increased armor | Pooled Luck. Temporarily steal bullet gravity, damage, or move speed from the opponent |
 | OG Pack | Con | Diablo Rounds. Bullets will deal damage over time | Energy Slash. Send out an energy wave |
-| Friend Pack 1 | Mark | Shadow Shot. Fire a quick secondary shot after firing | Grappling Spear. Throw a spear that drags your opponent towards |
+| Friend Pack 1 | Mark | Shadow Shot. Fire a quick secondary shot after firing | Grappling Spear. Throw a spear that drags your opponent towards you |
 | Friend Pack 1 | Angela | Growth Mindset. Slowly heal over time | Entangle. Root your opponent OR Lunge. Dash in a given direction |
 | Friend Pack 1 | River | Runner. Faster move speed | Brick Layer. Lay down blocks that damage enemies that walk on them |
 | Friend Pack 2 | Aidan | Passive | Active |
